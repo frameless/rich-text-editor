@@ -41,6 +41,6 @@
     "@utrecht/table-css": "1.5.0",
     "@utrecht/unordered-list-css": "1.5.0",
     "@utrecht/web-component-library-stencil": "3.4.0",
-    "prosemirror-model": "1.25.1"
+    "prosemirror-model": "1.25.13"
   }
 }
