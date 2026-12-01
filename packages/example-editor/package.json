@@ -26,7 +26,7 @@
     "@tiptap/core": "2.11.7",
     "@tiptap/pm": "2.11.7",
     "@utrecht/body-css": "1.2.0",
-    "@utrecht/heading-1-css": "1.5.0",
+    "@utrecht/heading-1-css": "3.0.1",
     "@utrecht/heading-2-css": "1.5.0",
     "@utrecht/heading-3-css": "1.5.0",
     "@utrecht/heading-4-css": "1.5.0",
